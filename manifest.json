@@ -1,0 +1,66 @@
+{
+    "name" : "神比孖良-广告主端",
+    "appid" : "__UNI__709FCA8",
+    "description" : "",
+    "versionName" : "1.1.0",
+    "versionCode" : 1,
+    "transformPx" : false,
+    "h5" : {
+        "devServer" : {
+            "port" : 5555,
+            "disableHostCheck" : true,
+            "proxy" : {
+                // "/api/seller": {
+                //   "target": "http://192.168.0.177:4002",
+                //   "changeOrigin": true,
+                //   "secure": false
+                // },
+                "/api/advertise/notice" : {
+                    "target" : "http://192.168.0.177:8000",
+                    "changeOrigin" : true,
+                    "secure" : false,
+                    "pathRewrite" : {
+                        //使用代理； 告诉他你这个连接要用代理
+                        "^/api/advertise/notice" : "/api/notice"
+                    }
+                },
+                "/api/advertise" : {
+                    "target" : "http://192.168.0.177:9000",
+                    "changeOrigin" : true,
+                    "secure" : false
+                }
+            }
+        },
+        "router" : {
+            "mode" : "history",
+            "base" : "/"
+        },
+        "optimization" : {
+            "treeShaking" : {
+                "enable" : true
+            }
+        }
+    },
+    "mp-weixin" : {
+        "setting" : {
+            "es6" : true,
+            "minified" : true,
+            "postcss" : true
+        },
+        "appid" : "wx8346f81f80139a16",
+        "lazyCodeLoading" : "requiredComponents"
+    },
+    "app-plus" : {
+        "modules" : {},
+        "distribute" : {
+            "sdkConfigs" : {
+                "oauth" : {},
+                "payment" : {},
+                "ad" : {}
+            },
+            "ios" : {
+                "dSYMs" : false
+            }
+        }
+    }
+}

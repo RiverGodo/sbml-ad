@@ -1,0 +1,323 @@
+{
+	"pages": [{
+			"path": "pages/bar/home",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/bar/mine",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+
+		{
+			"path": "pages/bar/ad",
+			"style": {
+				"navigationBarTitleText": "交易广场",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#FF6F2E",
+				"navigationBarTextStyle": "white"
+				// "app-plus":{
+				// 	"titleNView": false
+				// }
+			}
+		},
+		{
+			"path": "pages/set/info",
+			"style": {
+				"navigationBarTitleText": "个人信息",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/set/bindMobile",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+
+		{
+			"path": "pages/set/setting",
+			"style": {
+				"navigationBarTitleText": "设置",
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/set/about",
+			"style": {
+				"navigationBarTitleText": "关于我们",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/auth/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+				// "navigationStyle": "custom",
+				// "navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/auth/account/bindMobile",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/dealSquare/adExchange",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/ad/dealSquare/adSuccess",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/ad/my/order/buyOrder/orderList",
+			"style": {
+				"navigationBarTitleText": "购买广告卡订单",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/my/order/saleOrder/orderList",
+			"style": {
+				"navigationBarTitleText": "出售广告卡订单",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/my/adBalance/adBalanceList",
+			"style": {
+				"navigationBarTitleText": "广告卡",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/my/adBalance/adBalanceSale",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/ad/my/balance/money",
+			"style": {
+				"navigationBarTitleText": "余额",
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+
+			}
+		},
+		{
+			"path": "pages/ad/issue/adDetail",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/ad/my/balance/withdraw",
+			"style": {
+				"navigationStyle": "custom"
+				
+			}
+		},
+		{
+			"path": "pages/ad/my/balance/withdrawLog",
+			"style": {
+				"navigationBarTitleText": "提现记录",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/adAdd",
+			"style": {
+				"navigationBarTitleText": "新增广告",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/adAddSuccess",
+			"style": {
+				"navigationBarTitleText": "新增成功",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/adSelectAddress",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/ad/issue/adRank",
+			"style": {
+				"navigationBarTitleText": "榜单",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		}, {
+			"path": "pages/bar/issue",
+			"style": {
+				"navigationBarTitleText": "新增广告",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+
+		}, {
+			"path": "pages/ad/my/portrait",
+			"style": {
+				"navigationBarTitleText": "我的肖像权",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+
+		},  {
+			"path": "pages/ad/my/addPortrait",
+			"style": {
+				"navigationBarTitleText": "添加肖像权",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+
+		},
+		{
+			"path": "pages/set/bindPhoneNum",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+
+		}, {
+			"path": "pages/ad/my/balance/cardList",
+			"style": {
+				"navigationBarTitleText": "我的银行卡",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+
+		}, {
+			"path": "pages/ad/my/balance/bindCard",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			} 
+
+		}
+	    ,{
+            "path" : "pages/ad/issue/adProfitDetail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "广告详情",
+                "enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+            }
+        },{
+            "path" : "pages/ad/my/applyAdmission/applyAdmission",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "申请入驻",
+                "enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+            }
+        }
+        ,{
+            "path" : "pages/ad/my/applyAdmission/enterResult",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "申请结果",
+                "enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+            }
+            
+        } ,{
+            "path" : "pages/set/service",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "公告详情",
+                "enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+            }
+            
+        }
+    ],
+	"globalStyle": {
+		"navigationBarTitleText": "神比孖良-广告主端",
+		"navigationBarBackgroundColor": "#FF6F2E",
+		"navigationBarTextStyle": "white"
+	},
+	"tabBar": {
+		"color": "#969696",
+		"selectedColor": "#FF6F2E",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"fontSize": "12px",
+		"iconWidth": "20px",
+		"iconfontSrc": "/common/fonts/iconfont.ttf",
+		"list": [{
+				"pagePath": "pages/bar/home",
+				"iconPath": "static/images/bar/ad_home_n_icon.png",
+				"selectedIconPath": "static/images/bar/ad_home_s_icon.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/bar/ad",
+				"iconPath": "static/images/bar/ad_advertising_n_icon.png",
+				"selectedIconPath": "static/images/bar/ad_advertising_s_icon.png",
+				"text": "广告"
+			},
+			
+			{
+				"pagePath": "pages/bar/mine",
+				"iconPath": "static/images/bar/ad_my_n_icon.png",
+				"selectedIconPath": "static/images/bar/ad_my_s_icon.png",
+				"text": "我的"
+			}
+		]
+	}
+}
